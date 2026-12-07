@@ -1,0 +1,6 @@
+id=op_unlocker
+name=OP Unlocker
+version=0.2.0
+versionCode=23
+author=Azuroso
+description=Device dashboard, A/B DTBO PPS55 patch, ABL and Recovery flasher, and pinned image comparisons for ABL, Recovery, vbmeta and XBL configuration.

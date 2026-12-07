@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "generic",
+  "name": "Generic partition flasher",
+  "match_projects": [],
+  "partitions": {
+    "abl": "abl",
+    "recovery": "recovery",
+    "dtbo": "dtbo",
+    "vbmeta": "vbmeta",
+    "xbl_config": "xbl_config"
+  },
+  "actions": {
+    "dtbo_pps55": false,
+    "abl": true,
+    "recovery": true
+  },
+  "dtbo": null
+}

@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "id": "oppo-pad-3",
+  "name": "OPPO Pad 3",
+  "match_projects": [
+    "24924",
+    "0x615c",
+    "24926",
+    "0x615e"
+  ],
+  "partitions": {
+    "abl": "abl",
+    "recovery": "recovery",
+    "dtbo": "dtbo",
+    "vbmeta": "vbmeta",
+    "xbl_config": "xbl_config"
+  },
+  "actions": {
+    "dtbo_pps55": true,
+    "abl": true,
+    "recovery": true
+  },
+  "dtbo": {
+    "projects": [
+      {
+        "id": "24924",
+        "aliases": [
+          "0x615c"
+        ],
+        "reference": "24974"
+      },
+      {
+        "id": "24926",
+        "aliases": [
+          "0x615e"
+        ],
+        "reference": "24976"
+      }
+    ],
+    "project_property": "oplus,project-id",
+    "protocol": {
+      "symbol": "oplus_cpa",
+      "property": "oplus,protocol_list",
+      "id": 2,
+      "power_w": 55,
+      "values": [
+        4,
+        44,
+        3,
+        80,
+        2,
+        55,
+        1,
+        18,
+        5,
+        18
+      ]
+    },
+    "set_properties": [
+      {
+        "symbol": "oplus_chg_core",
+        "property": "oplus,common-charge-icl-support",
+        "type": "x",
+        "values": []
+      }
+    ],
+    "copy_properties": [
+      {
+        "symbol": "oplus_pps_charge",
+        "properties": [
+          "oplus,curr_max_ma",
+          "oplus,pps_strategy_normal_current",
+          "oplus,pps_strategy_high_current",
+          "oplus,pps_ibat_over_third",
+          "oplus,pps_ibat_over_oplus"
+        ]
+      },
+      {
+        "symbol": "oplus_vooc",
+        "properties": [
+          "oplus,vooc_power_max_w",
+          "oplus,vooc_curr_max",
+          "oplus,vooc_project",
+          "oplus,general_strategy_data",
+          "oplus,abnormal_adapter_current",
+          "oplus,abnormal_over_80w_adapter_current"
+        ]
+      },
+      {
+        "symbol": "oplus_monitor",
+        "properties": [
+          "track,wired_max_power",
+          "track,wired_fast_chg_scheme"
+        ]
+      },
+      {
+        "symbol": "oplus_sc8547a",
+        "properties": [
+          "oplus_spec,voocphy_current_default",
+          "oplus_spec,voocphy_ibat_over_current"
+        ]
+      }
+    ],
+    "strategies": [
+      {
+        "symbol": "oplus_pps_charge",
+        "subtrees": [
+          "pps_charge_third_strategy",
+          "pps_charge_oplus_strategy"
+        ],
+        "property_prefix": "strategy_temp_"
+      },
+      {
+        "symbol": "oplus_sc8547a",
+        "subtrees": [
+          "svooc_charge_strategy"
+        ],
+        "property_prefix": "strategy_temp_"
+      }
+    ]
+  }
+}

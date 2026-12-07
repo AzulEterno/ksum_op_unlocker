@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "oneplus-13",
+  "name": "OnePlus 13 (CPH2653)",
+  "match_projects": [
+    "23821",
+    "0x5d0d"
+  ],
+  "partitions": {
+    "abl": "abl",
+    "recovery": "recovery",
+    "dtbo": "dtbo",
+    "vbmeta": "vbmeta",
+    "xbl_config": "xbl_config"
+  },
+  "actions": {
+    "dtbo_pps55": false,
+    "abl": true,
+    "recovery": true
+  },
+  "dtbo": null
+}
