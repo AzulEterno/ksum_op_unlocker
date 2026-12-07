@@ -20,7 +20,8 @@ Firmware changes require a separate action and confirmation.
 ## Documentation
 
 - [Wiki index](wiki/README.md)
-- [Device support and configuration](wiki/Device-Profiles.md)
+- [Supported devices](wiki/Supported-Devices.md)
+- [Add a device profile](wiki/Add-a-Device-Profile.md)
 - [Partition hashes, pinned images and Recovery](wiki/Partition-Images.md)
 - [ABL, rollback and signing checks](wiki/ABL-Swap.md)
 - [Build and verification](wiki/Build-and-Verification.md)

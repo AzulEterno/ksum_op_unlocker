@@ -18,7 +18,7 @@ cleans that scratch on exit.
   ColorOS lookup checks `ro.build.version.oplusrom`, `ro.build.version.opporom`
   and `ro.rom.version` in order. [AVB and bootloader diagnostics](AVB-and-Bootloader.md)
 - **Patches** contains the partition tools available for the selected profile.
-  [Device profiles](Device-Profiles.md)
+  [Supported devices](Supported-Devices.md)
 - **Settings** stores appearance and language preferences for this WebView.
   [Appearance and translations](Translations.md)
 

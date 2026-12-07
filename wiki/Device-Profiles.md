@@ -1,19 +1,15 @@
 # Device profiles
 
+Use the device guides to check the tools available for your project code.
+[Supported devices](Supported-Devices.md)
+
+For a starter profile and a verification walkthrough, see
+[Add a device profile](Add-a-Device-Profile.md).
+
 Device-specific data lives in `src/module/device_profiles/*.json`, installed as
 `/data/adb/modules/op_unlocker/device_profiles/*.json`. Changes are read on every
 new status/action command; no WebUI rebuild is needed. Module upgrades replace
 these files, so keep custom copies outside the module directory.
-
-- `oppo-pad-3.json`: projects 24924/24926 (including 0x615c/0x615e aliases), DTBO
-  reference overlay mappings 24974/24976, protocol/power pair, property settings,
-  copied charging property groups and strategy subtrees.
-- `oneplus-13.json`: OnePlus 13 CPH2653 / OP5D55L1, project 23821 (0x5d0d).
-  ABL and Recovery use their standard A/B partition names. DTBO is disabled and
-  its card is hidden; this profile makes no charging-status claim.
-- `generic.json`: fallback for unmatched or unidentified projects. DTBO patching
-  is disabled. ABL and Recovery are available where their partitions exist.
-  Confirm that an image is compatible with your device before using it.
 
 Each file uses schema 1 with `id`, `name`, `match_projects`, `partitions`, `actions`
 and `dtbo`. `match_projects` contains observed project strings; kernel boot data
